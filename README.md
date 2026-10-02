@@ -1,6 +1,8 @@
 # React + TypeScript + Vite
 
-enlace: https://landing-page-lovat-ten.vercel.app
+enlace: https://carestacks-landing-page.vercel.app/
+
+Despliegue de producción: `vercel deploy --prod --yes` desde este repositorio. La conexión automática de Vercel con GitHub aún no está configurada.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
