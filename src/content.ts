@@ -56,12 +56,14 @@ export interface VideoSectionContent {
   readonly text: string
   readonly placeholder: string
   readonly youtubeEmbedUrl?: string
-  readonly youtubeWatchUrl?: string
+  readonly watchUrl?: string
   readonly watchLinkLabel?: string
   readonly posterUrl?: string
   readonly playLabel?: string
   readonly isReversed?: boolean
 }
+
+const PRODUCT_VIDEO_URL = 'https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQD9H0d9sU4tQJuKV5PStHyuAYjfXdpoDfRe-xCc_R1401s'
 
 const NAV_ITEMS: readonly NavItem[] = [
   { label: 'Inicio', href: '#inicio', isActive: true },
@@ -187,7 +189,7 @@ const VIDEO_SECTIONS: readonly VideoSectionContent[] = [
     text: 'Conoce a los integrantes de CareConnect y cómo trabajan juntos para mejorar la coordinación del cuidado.',
     placeholder: 'Video About the Team',
     youtubeEmbedUrl: 'https://www.youtube.com/embed/ZwQVJLCs5eM',
-    youtubeWatchUrl: 'https://www.youtube.com/watch?v=ZwQVJLCs5eM',
+    watchUrl: 'https://www.youtube.com/watch?v=ZwQVJLCs5eM',
     watchLinkLabel: 'Ver el video en YouTube',
     posterUrl: 'https://i.ytimg.com/vi/ZwQVJLCs5eM/hqdefault.jpg',
     playLabel: 'Reproducir video del equipo',
@@ -198,11 +200,9 @@ const VIDEO_SECTIONS: readonly VideoSectionContent[] = [
     title: 'Mira cómo CareConnect organiza el cuidado diario',
     text: 'Descubre cómo CareConnect reúne la agenda, los recordatorios y la información de salud para pacientes y cuidadores.',
     placeholder: 'Video About the Product',
-    youtubeEmbedUrl: 'https://www.youtube.com/embed/YFN2_9v4vJA',
-    youtubeWatchUrl: 'https://www.youtube.com/watch?v=YFN2_9v4vJA',
-    watchLinkLabel: 'Ver el video en YouTube',
-    posterUrl: 'https://i.ytimg.com/vi/YFN2_9v4vJA/hqdefault.jpg',
-    playLabel: 'Reproducir video del producto',
+    watchUrl: PRODUCT_VIDEO_URL,
+    watchLinkLabel: 'Ver el video en Microsoft Stream',
+    playLabel: 'Ver video del producto en Microsoft Stream',
     isReversed: true,
   },
 ]
@@ -485,7 +485,7 @@ export const CONTENT: Record<Locale, LandingContent> = {
         text: 'Meet the CareConnect team and see how they work together to improve care coordination.',
         placeholder: 'About the Team video',
         youtubeEmbedUrl: 'https://www.youtube.com/embed/ZwQVJLCs5eM',
-        youtubeWatchUrl: 'https://www.youtube.com/watch?v=ZwQVJLCs5eM',
+        watchUrl: 'https://www.youtube.com/watch?v=ZwQVJLCs5eM',
         watchLinkLabel: 'Watch the video on YouTube',
         posterUrl: 'https://i.ytimg.com/vi/ZwQVJLCs5eM/hqdefault.jpg',
         playLabel: 'Play the team video',
@@ -496,11 +496,9 @@ export const CONTENT: Record<Locale, LandingContent> = {
         title: 'See how CareConnect organizes daily care',
         text: 'Discover how CareConnect brings schedules, reminders, and health information together for patients and caregivers.',
         placeholder: 'About the Product video',
-        youtubeEmbedUrl: 'https://www.youtube.com/embed/YFN2_9v4vJA',
-        youtubeWatchUrl: 'https://www.youtube.com/watch?v=YFN2_9v4vJA',
-        watchLinkLabel: 'Watch the video on YouTube',
-        posterUrl: 'https://i.ytimg.com/vi/YFN2_9v4vJA/hqdefault.jpg',
-        playLabel: 'Play the product video',
+        watchUrl: PRODUCT_VIDEO_URL,
+        watchLinkLabel: 'Watch the video on Microsoft Stream',
+        playLabel: 'Watch the product video on Microsoft Stream',
         isReversed: true,
       },
     ],

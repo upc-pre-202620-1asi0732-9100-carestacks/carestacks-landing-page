@@ -341,6 +341,11 @@ function VideoSection({ section }: VideoSectionProps) {
                 <span className="video-frame__play" aria-hidden="true" />
                 <span className="video-frame__poster-label">{section.playLabel ?? section.placeholder}</span>
               </button>
+            ) : section.watchUrl ? (
+              <a className="video-frame__poster" href={section.watchUrl} target="_blank" rel="noopener noreferrer" aria-label={section.playLabel ?? section.placeholder}>
+                <span className="video-frame__play" aria-hidden="true" />
+                <span className="video-frame__poster-label">{section.playLabel ?? section.placeholder}</span>
+              </a>
             ) : (
               <div className="video-frame__placeholder">
                 <span className="video-frame__play" aria-hidden="true" />
@@ -348,8 +353,8 @@ function VideoSection({ section }: VideoSectionProps) {
               </div>
             )}
           </div>
-          {section.youtubeWatchUrl && section.watchLinkLabel && (
-            <a className="video-section__watch" href={section.youtubeWatchUrl} target="_blank" rel="noopener noreferrer">
+          {section.watchUrl && section.watchLinkLabel && (
+            <a className="video-section__watch" href={section.watchUrl} target="_blank" rel="noopener noreferrer">
               {section.watchLinkLabel} <span aria-hidden="true">↗</span>
             </a>
           )}

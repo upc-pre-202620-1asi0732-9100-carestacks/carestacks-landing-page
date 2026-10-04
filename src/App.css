@@ -580,6 +580,7 @@
   background: var(--color-primary-strong);
   color: white;
   cursor: pointer;
+  text-decoration: none;
 }
 
 .video-frame__poster img,
