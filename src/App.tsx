@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 
 import heroImage from './assets/heroImg.png'
 import './App.css'
-import { ICON_NAME } from './content'
+import { CONTACT_URL, ICON_NAME } from './content'
 import type { ContentCard, IconContentCard, FeatureCard, Plan, FooterGroup, VideoSectionContent, IconName, LandingContent } from './content'
 
 const ASSETS = {
@@ -572,9 +572,9 @@ function App() {
 
           <address className="footer-contact">
             <h2>{text.contactTitle}</h2>
-            <a href="mailto:hola@careconnect.app">
+            <a href={CONTACT_URL}>
               <Icon name={ICON_NAME.MAIL} />
-              hola@careconnect.app
+              {text.contactLabel}
             </a>
             <p>{text.contactText}</p>
           </address>

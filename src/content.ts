@@ -15,6 +15,9 @@ export const ICON_NAME = {
 
 export type IconName = (typeof ICON_NAME)[keyof typeof ICON_NAME]
 
+export const CONTACT_URL = 'https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-landing-page/issues'
+const TERMS_URL = 'https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-report/blob/chapter-6/README.md#528-acuerdo-de-servicio---saas-saas-agreement'
+
 export interface NavItem {
   readonly label: string
   readonly href: string
@@ -223,15 +226,14 @@ const FOOTER_GROUPS: readonly FooterGroup[] = [
       { label: 'Organizar medicación', href: '#funciones' },
       { label: 'Centralizar documentos', href: '#funciones' },
       { label: 'Coordinar familia', href: '#beneficios' },
-      { label: 'Solicitar demo', href: 'mailto:hola@careconnect.app?subject=Solicitar%20demo%20de%20CareConnect' },
+      { label: 'Contactar al equipo', href: CONTACT_URL },
     ],
   },
   {
     title: 'Soporte',
     links: [
-      { label: 'Escribir a soporte', href: 'mailto:hola@careconnect.app?subject=Necesito%20ayuda%20con%20CareConnect' },
-      { label: 'Privacidad de datos', href: 'mailto:hola@careconnect.app?subject=Consulta%20sobre%20privacidad%20de%20datos' },
-      { label: 'Contacto comercial', href: 'mailto:hola@careconnect.app?subject=Consulta%20comercial%20CareConnect' },
+      { label: 'Consultas del proyecto', href: CONTACT_URL },
+      { label: 'Términos y condiciones', href: TERMS_URL },
     ],
   },
 ]
@@ -290,6 +292,7 @@ interface PageText {
   readonly highlightsLabel: string
   readonly footerNavigation: string
   readonly contactTitle: string
+  readonly contactLabel: string
   readonly contactText: string
   readonly rights: string
   readonly medicalNote: string
@@ -351,13 +354,14 @@ export const CONTENT: Record<Locale, LandingContent> = {
       choosePlan: 'Elegir plan',
       ctaTitle: 'Cuida mejor, con más orden y tranquilidad',
       ctaText: 'CareConnect te ayuda a ordenar el cuidado de tus seres queridos con recordatorios, documentos, seguimiento diario y coordinación familiar.',
-      ctaButton: 'Probá CareConnect',
-      ctaHref: 'mailto:hola@careconnect.app?subject=Quiero%20probar%20CareConnect',
+      ctaButton: 'Contactar al equipo',
+      ctaHref: CONTACT_URL,
       footerIntro: 'Una app para familias que necesitan ordenar tratamientos, citas, documentos y tareas de cuidado sin depender de chats interminables.',
       highlightsLabel: 'Puntos clave de CareConnect',
       footerNavigation: 'Navegación del pie de página',
       contactTitle: 'Contacto',
-      contactText: 'Atención para familias, cuidadores y equipos de salud.',
+      contactLabel: 'Consultas del proyecto en GitHub',
+      contactText: 'Canal público del equipo de CareStacks.',
       rights: '© 2026 CareConnect. Todos los derechos reservados.',
       medicalNote: 'Diseñado para organizar el cuidado, no para reemplazar la indicación médica profesional.',
     },
@@ -518,15 +522,14 @@ export const CONTENT: Record<Locale, LandingContent> = {
           { label: 'Manage medication', href: '#funciones' },
           { label: 'Organize documents', href: '#funciones' },
           { label: 'Coordinate family care', href: '#beneficios' },
-          { label: 'Request a demo', href: 'mailto:hola@careconnect.app?subject=CareConnect%20demo%20request' },
+          { label: 'Contact the team', href: CONTACT_URL },
         ],
       },
       {
         title: 'Support',
         links: [
-          { label: 'Contact support', href: 'mailto:hola@careconnect.app?subject=CareConnect%20support%20request' },
-          { label: 'Data privacy', href: 'mailto:hola@careconnect.app?subject=CareConnect%20data%20privacy%20question' },
-          { label: 'Business inquiries', href: 'mailto:hola@careconnect.app?subject=CareConnect%20business%20inquiry' },
+          { label: 'Project inquiries', href: CONTACT_URL },
+          { label: 'Terms and conditions', href: TERMS_URL },
         ],
       },
     ],
@@ -575,13 +578,14 @@ export const CONTENT: Record<Locale, LandingContent> = {
       choosePlan: 'Choose plan',
       ctaTitle: 'Care with more clarity and peace of mind',
       ctaText: 'CareConnect helps you organize your loved ones’ care with reminders, documents, daily follow-up, and family coordination.',
-      ctaButton: 'Try CareConnect',
-      ctaHref: 'mailto:hola@careconnect.app?subject=I%20want%20to%20try%20CareConnect',
+      ctaButton: 'Contact the team',
+      ctaHref: CONTACT_URL,
       footerIntro: 'An app for families who need to organize treatments, appointments, documents, and care tasks without endless chats.',
       highlightsLabel: 'CareConnect highlights',
       footerNavigation: 'Footer navigation',
       contactTitle: 'Contact',
-      contactText: 'Support for families, caregivers, and healthcare teams.',
+      contactLabel: 'Project inquiries on GitHub',
+      contactText: 'The CareStacks team’s public channel.',
       rights: '© 2026 CareConnect. All rights reserved.',
       medicalNote: 'Designed to organize care, not to replace professional medical advice.',
     },
