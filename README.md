@@ -4,6 +4,8 @@ enlace: https://carestacks-landing-page.vercel.app/
 
 Despliegue de producción: `vercel deploy --prod --yes` desde este repositorio. La conexión automática de Vercel con GitHub aún no está configurada.
 
+La revisión AV2 se prepara en `chapter-8`. Los accesos de contacto en español e inglés usan el [canal público del informe](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-report/issues); la ruta de issues de este repositorio devuelve 404 a visitantes sin sesión. El CI también comprueba los pushes a `chapter-8`. La revisión se mantiene separada de la publicación de producción y del merge a `main`.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

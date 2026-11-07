@@ -15,7 +15,7 @@ export const ICON_NAME = {
 
 export type IconName = (typeof ICON_NAME)[keyof typeof ICON_NAME]
 
-export const CONTACT_URL = 'https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-landing-page/issues'
+export const CONTACT_URL = 'https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-report/issues'
 const TERMS_URL = 'https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-report/blob/chapter-6/README.md#528-acuerdo-de-servicio---saas-saas-agreement'
 
 export interface NavItem {

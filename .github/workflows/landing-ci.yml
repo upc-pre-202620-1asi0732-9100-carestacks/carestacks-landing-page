@@ -3,6 +3,7 @@ name: Landing CI
 on:
   push:
     branches:
+      - chapter-8
       - develop
       - main
 
