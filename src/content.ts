@@ -16,7 +16,8 @@ export const ICON_NAME = {
 export type IconName = (typeof ICON_NAME)[keyof typeof ICON_NAME]
 
 export const WEB_APP_URL = 'https://carestacks-web.onrender.com'
-export const CONTACT_URL = 'https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-landing-page/issues'
+export const CONTACT_EMAIL = 'u202319563@upc.edu.pe'
+export const CONTACT_URL = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Consulta CareConnect')}`
 const TERMS_URL = 'https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-report/blob/chapter-6/README.md#528-acuerdo-de-servicio---saas-saas-agreement'
 
 export interface NavItem {
@@ -233,7 +234,7 @@ const FOOTER_GROUPS: readonly FooterGroup[] = [
   {
     title: 'Soporte',
     links: [
-      { label: 'Consultas del proyecto', href: CONTACT_URL },
+      { label: 'Escríbenos por correo', href: CONTACT_URL },
       { label: 'Términos y condiciones', href: TERMS_URL },
     ],
   },
@@ -361,8 +362,8 @@ export const CONTENT: Record<Locale, LandingContent> = {
       highlightsLabel: 'Puntos clave de CareConnect',
       footerNavigation: 'Navegación del pie de página',
       contactTitle: 'Contacto',
-      contactLabel: 'Consultas del proyecto en GitHub',
-      contactText: 'Canal público del equipo de CareStacks.',
+      contactLabel: 'Escríbenos por correo',
+      contactText: 'Respondemos tus consultas sin necesidad de crear una cuenta.',
       rights: '© 2026 CareConnect. Todos los derechos reservados.',
       medicalNote: 'Diseñado para organizar el cuidado, no para reemplazar la indicación médica profesional.',
     },
@@ -529,7 +530,7 @@ export const CONTENT: Record<Locale, LandingContent> = {
       {
         title: 'Support',
         links: [
-          { label: 'Project inquiries', href: CONTACT_URL },
+          { label: 'Email us', href: CONTACT_URL },
           { label: 'Terms and conditions', href: TERMS_URL },
         ],
       },
@@ -585,8 +586,8 @@ export const CONTENT: Record<Locale, LandingContent> = {
       highlightsLabel: 'CareConnect highlights',
       footerNavigation: 'Footer navigation',
       contactTitle: 'Contact',
-      contactLabel: 'Project inquiries on GitHub',
-      contactText: 'The CareStacks team’s public channel.',
+      contactLabel: 'Email us',
+      contactText: 'We answer your questions, no account required.',
       rights: '© 2026 CareConnect. All rights reserved.',
       medicalNote: 'Designed to organize care, not to replace professional medical advice.',
     },
