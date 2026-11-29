@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next'
 
 import heroImage from './assets/heroImg.png'
 import './App.css'
-import { CONTACT_URL, ICON_NAME } from './content'
+import { CONTACT_EMAIL, CONTACT_URL, ICON_NAME, WEB_APP_URL } from './content'
 import type { ContentCard, IconContentCard, FeatureCard, Plan, FooterGroup, VideoSectionContent, IconName, LandingContent } from './content'
 
 const ASSETS = {
@@ -288,7 +288,10 @@ function PlanCard({ plan, choosePlan }: PlanCardProps) {
           </li>
         ))}
       </ul>
-      <a className={plan.isRecommended ? 'button button--primary' : 'button button--outline'} href="#contacto">
+      <a
+        className={plan.isRecommended ? 'button button--primary' : 'button button--outline'}
+        href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`CareConnect - ${plan.name}`)}&body=${encodeURIComponent(`${plan.name}: ${plan.price}${plan.period}`)}`}
+      >
         {choosePlan}
       </a>
     </article>
@@ -416,7 +419,13 @@ function App() {
                 </a>
               ))}
             </nav>
-            <a className="button button--small button--primary site-header__cta" href="#precio" onClick={closeMobileMenu}>
+            <a
+              className="button button--small button--primary site-header__cta"
+              href={WEB_APP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={closeMobileMenu}
+            >
               {text.tryApp}
             </a>
           </div>
